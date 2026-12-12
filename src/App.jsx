@@ -84,15 +84,18 @@ export default function App() {
         </nav>
 
         <header className="hero" id="top">
-          <div className="hero-meta"><span>● PRODUCT MANAGER · GURUGRAM</span><span>PORTFOLIO / 2026</span></div>
-          <h1>GOOD<br />PRODUCTS<br />START WITH<br /><span>GOOD QUESTIONS.</span></h1>
-          <div className="hero-lower">
-            <div>
-              <p className="hero-copy">I'm Sushant — a Product Manager working across fintech, B2B SaaS and AI-native products. I like getting close to the problem, finding the friction, and helping teams turn insight into something useful.</p>
-              <a className="action" href="#work">SEE WHAT I'VE BEEN WORKING ON ↘</a>
+          <div className="hero-content">
+            <div className="hero-meta"><span>● PRODUCT MANAGER · GURUGRAM</span><span>PORTFOLIO / 2026</span></div>
+            <h1>GOOD<br />PRODUCTS<br />START WITH<br /><span>GOOD QUESTIONS.</span></h1>
+            <div className="hero-lower">
+              <div>
+                <p className="hero-copy">I'm Sushant — a Product Manager working across fintech, B2B SaaS and AI-native products. I like getting close to the problem, finding the friction, and helping teams turn insight into something useful.</p>
+                <a className="action" href="#work">SEE WHAT I'VE BEEN WORKING ON ↘</a>
+              </div>
+              <div className="hero-quote">Curiosity first.<br />Clarity always.<br />Execution matters.</div>
             </div>
-            <div className="hero-quote">Curiosity first.<br />Clarity always.<br />Execution matters.</div>
           </div>
+          <div className="hero-art"><img src="/career-timeline.webp" alt="Career timeline: VIT Bhopal University, Synapse Technologies, Devtron and Ram Fincorp" /></div>
         </header>
 
         <div className="marquee" aria-label="Scrolling product interests">

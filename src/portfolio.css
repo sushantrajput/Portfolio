@@ -79,3 +79,16 @@
 @media(max-width:760px){#portfolio .nav{height:60px;padding:0 20px}#portfolio .navlinks{gap:12px;font-size:10px}#portfolio .hero{padding:48px 22px 52px}#portfolio .hero h1{font-size:clamp(48px,10vw,76px);letter-spacing:-.07em}#portfolio .hero-meta{margin-bottom:28px;font-size:9px}#portfolio .hero-lower{display:block}#portfolio .hero-quote{text-align:left;margin-top:22px;font-size:18px}#portfolio .section{padding:48px 22px}#portfolio .section-head{display:block}#portfolio .side-note{margin-top:15px;max-width:420px}#portfolio .projects{grid-template-columns:1fr 1fr}#portfolio .about-grid{grid-template-columns:1fr 1fr}#portfolio .job{grid-template-columns:1fr;gap:8px}#portfolio .contact{padding:36px 22px;grid-template-columns:1fr}#portfolio .contact-links{flex-direction:row;flex-wrap:wrap}#portfolio .footer{padding:17px 22px;flex-wrap:wrap;gap:10px}}
 @media(max-width:520px){#portfolio .navlinks{gap:9px;font-size:8px}#portfolio .nav{padding:0 14px}#portfolio .hero{padding:40px 18px 44px}#portfolio .hero-meta{font-size:8px;letter-spacing:.5px}#portfolio .hero h1{font-size:clamp(43px,11vw,58px)}#portfolio .section{padding:42px 18px}#portfolio .projects{grid-template-columns:1fr}#portfolio .about-grid{grid-template-columns:1fr}#portfolio .contact{padding:32px 18px}#portfolio .footer{padding:16px 18px}}
 @media(prefers-reduced-motion:reduce){#portfolio .marquee-track{animation:none}}
+
+
+/* Hero career timeline image — added without changing other sections */
+#portfolio .hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr);align-items:center;gap:clamp(22px,3.5vw,58px)}
+#portfolio .hero-content{min-width:0}
+#portfolio .hero h1{font-size:clamp(48px,5.2vw,88px);max-width:none}
+#portfolio .hero-art{width:100%;min-width:0;display:flex;align-items:center;justify-content:center}
+#portfolio .hero-art img{display:block;width:100%;max-width:620px;max-height:78vh;height:auto;object-fit:contain;mix-blend-mode:multiply}
+@media(max-width:760px){
+  #portfolio .hero{grid-template-columns:1fr;gap:26px}
+  #portfolio .hero-art{grid-row:2}
+  #portfolio .hero-art img{width:min(82%,420px);max-height:none}
+}
